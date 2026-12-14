@@ -1,6 +1,6 @@
 <iframe title="{{ include.titulo }}" aria-label="{{ include.titulo }}"
   id="datawrapper-chart-{{ include.id }}"
-  src="https://datawrapper.dwcdn.net/{{ include.id }}/1/"
+  src="https://datawrapper.dwcdn.net/{{ include.id }}/{{ include.versao | default: 1 }}/"
   scrolling="no" frameborder="0" style="width:100%; border:none;"
   height="{{ include.altura }}" data-external="1"></iframe>
 <script>
