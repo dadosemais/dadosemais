@@ -1,0 +1,18 @@
+<iframe title="{{ include.titulo }}" aria-label="{{ include.titulo }}"
+  id="datawrapper-chart-{{ include.id }}"
+  src="https://datawrapper.dwcdn.net/{{ include.id }}/1/"
+  scrolling="no" frameborder="0" style="width:100%; border:none;"
+  height="{{ include.altura }}" data-external="1"></iframe>
+<script>
+if (!window.ajustaGraficos) {
+  window.ajustaGraficos = true;
+  window.addEventListener("message", function (e) {
+    var alturas = e.data && e.data["datawrapper-height"];
+    if (!alturas) return;
+    document.querySelectorAll("iframe").forEach(function (f) {
+      if (f.contentWindow === e.source)
+        for (var k in alturas) f.style.height = alturas[k] + "px";
+    });
+  });
+}
+</script>
