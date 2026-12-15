@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<h1 class="page-heading">{{ page.title }}</h1>
+<ul class="cards">
+{% for post in site.posts %}
+<li class="card"><a href="{{ post.url | relative_url }}">
+{% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% else %}<div class="sem-capa"></div>{% endif %}
+<div class="card-corpo">
+<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
+<h2>{{ post.title | escape }}</h2>
+<p>{{ post.resumo | default: post.excerpt | strip_html | truncatewords: 28 }}</p>
+</div>
+</a></li>
+{% endfor %}
+</ul>

@@ -1,4 +1,4 @@
 ---
-layout: home
-title: Início
+layout: inicio
+title: Últimas matérias
 ---
