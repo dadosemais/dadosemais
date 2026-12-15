@@ -2,7 +2,7 @@
 layout: post
 title: "Retrospectiva política: Eleições 2026 em 26 gráficos"
 author: Maxmiliano Augusto
-resumo: "_Ampla vitória do PL e virada do presidente Lula marcaram o pleito_"
+resumo: "Ampla vitória do PL e virada do presidente Lula marcaram o pleito"
 image: /assets/capa-2026-12-14-eleicoes-2026-em-26-graficos.jpg
 image_alt: "Urna eletrônica"
 image_credit: "Fernando Frazão/Agência Brasil"
