@@ -2,13 +2,11 @@
 layout: post
 title: "Retrospectiva política: Eleições 2026 em 26 gráficos"
 author: Maxmiliano Augusto
-resumo: "Resumo das Eleições 2026."
+resumo: "_Ampla vitória do PL e virada do presidente Lula marcaram o pleito_"
 image: /assets/capa-2026-12-14-eleicoes-2026-em-26-graficos.jpg
 image_alt: "Urna eletrônica"
 image_credit: "Fernando Frazão/Agência Brasil"
 ---
-
-*Ampla vitória do PL e virada do presidente Lula marcaram o pleito*
 
 Um total de 1.059 deputados das unidades da federação, 513 deputados federais, 54 senadores, 27 governadores e 1 presidente da república foram escolhidos pelo povo brasileiro nas Eleições de 2026.
 
@@ -82,11 +80,9 @@ No recorte por gênero, o Senado será representado por 62 homens e 19 mulheres.
 
 Na chefia dos governos as mulheres também são minoria. Apenas 3 das 27 unidades federativas terão governadoras:
 
-**Mailza Assis (PP - AC)**
-
-**Celina Leão (PP - DF)**
-
-**Raquel Lyra (PSD - PE)**
+**Mailza Assis (PP - AC)**\
+**Celina Leão (PP - DF)**\
+**Raquel Lyra (PSD - PE)**\
 
 
 <!-- GRÁFICO 08 -->
@@ -96,28 +92,20 @@ Das 3 governadoras, apenas Raquel Lyra (PSD - PE) conseguiu vencer a disputa no 
 
 Outros 10 governadores também conseguiram se reeleger, sendo mais 5 no Nordeste:
 
-**Elmano de Freitas (PT - CE)**
-
-**Fábio Mitidieri (PSD - SE)**
-
-**Jerônimo Rodrigues (PT - BA)**
-
-**Lucas Ribeiro (PP - PB)**, tendo assumido o governo em abril de 2026, após a renúncia de João Azevêdo (PSB)
-
-**Rafael Fonteles (PT - PI)**
+**Elmano de Freitas (PT - CE)**\
+**Fábio Mitidieri (PSD - SE)**\
+**Jerônimo Rodrigues (PT - BA)**\
+**Lucas Ribeiro (PP - PB)**, tendo assumido o governo em abril de 2026, após a renúncia de João Azevêdo (PSB)\
+**Rafael Fonteles (PT - PI)**\
 
 
 E outros 5 distribuídos entre as regiões Centro-Oeste, Sul e Sudeste:
 
-**Daniel Vilela (MDB - GO)**, tendo assumido o cargo em março de 2026, após a desincompatibilização de Ronaldo Caiado (PSD)
-
-**Eduardo Riedel (PP - MS)**
-
-**Otaviano Pivetta (REPUBLICANOS - MT)**, tendo assumido o cargo em março de 2026, após a renúncia de Mauro Mendes (UB)
-
-**Jorginho Mello (PL - SC)**
-
-**Tarcísio de Freitas (REPUBLICANOS - SP)**
+**Daniel Vilela (MDB - GO)**, tendo assumido o cargo em março de 2026, após a desincompatibilização de Ronaldo Caiado (PSD)\
+**Eduardo Riedel (PP - MS)**\
+**Otaviano Pivetta (REPUBLICANOS - MT)**, tendo assumido o cargo em março de 2026, após a renúncia de Mauro Mendes (UB)\
+**Jorginho Mello (PL - SC)**\
+**Tarcísio de Freitas (REPUBLICANOS - SP)**\
 
 
 Diogo Wandembruck explica que _“o comportamento do eleitorado evidenciou o predomínio do chamado voto retrospectivo”_. Esse tipo de voto garante tanto a continuidade de um governante quanto a transferência de voto para um(a) indicado(a). 
@@ -128,17 +116,12 @@ _“Nos cenários em que a continuidade se confirmou, a eficiência na entrega d
 
 Dos que tentaram a reeleição, 6 não obtiveram êxito:
 
-**Clécio Luís (UNIÃO - AP)**
-
-**Hana Ghassan (MDB - PA)**, tendo assumido o governo após a renúncia do ex-governador Helder Barbalho (MDB)
-
-**Mateus Simões (PSD - MG)**, tendo assumido o cargo em março de 2026 após a desincompatibilização de Romeu Zema (NOVO)
-
-**Ricardo Ferraço (MDB - ES)**, tendo assumido o cargo em abril de 2026, após a desincompatibilização de Renato Casagrande (PSB)
-
-**Roberto Cidade (UNIÃO - AM)**, tendo preenchido um mandato-tampão. Assumiu após as renúncias simultâneas do governador Wilson Lima (UB) e do vice Tadeu de Souza (PP)
-
-**Soldado Sampaio (REPUBLICANOS - RR)**, tendo preenchido um mandato-tampão. Assumiu o comando do Executivo estadual na condição de presidente da Assembleia Legislativa
+**Clécio Luís (UNIÃO - AP)**\
+**Hana Ghassan (MDB - PA)**, tendo assumido o governo após a renúncia do ex-governador Helder Barbalho (MDB)\
+**Mateus Simões (PSD - MG)**, tendo assumido o cargo em março de 2026 após a desincompatibilização de Romeu Zema (NOVO)\
+**Ricardo Ferraço (MDB - ES)**, tendo assumido o cargo em abril de 2026, após a desincompatibilização de Renato Casagrande (PSB)\
+**Roberto Cidade (UNIÃO - AM)**, tendo preenchido um mandato-tampão. Assumiu após as renúncias simultâneas do governador Wilson Lima (UB) e do vice Tadeu de Souza (PP)\
+**Soldado Sampaio (REPUBLICANOS - RR)**, tendo preenchido um mandato-tampão. Assumiu o comando do Executivo estadual na condição de presidente da Assembleia Legislativa\
 
 
 <!-- GRÁFICO 09 -->
@@ -153,26 +136,19 @@ A liderança em percentual de votos ficou com **Rafael Fonteles (PT - PI)**: 70,
 
 O PT de Rafael Fonteles (PI) fez outros 3 governadores. Todos no nordeste:
 
-**Cadu de Lula (PT - RN)**
-
-**Elmano de Freitas (PT - CE)**
-
-**Jerônimo Rodrigues (PT - BA)**
+**Cadu de Lula (PT - RN)**\
+**Elmano de Freitas (PT - CE)**\
+**Jerônimo Rodrigues (PT - BA)**\
 
 
 E assim como no Senado, os candidatos do PL, ao governo, foram a escolha preferida do eleitorado, com 6 eleitos no total:
 
-**Arthur Henrique (PL - RR)**
-
-**Douglas Ruas (PL - RJ)**
-
-**Jorginho Mello (PL - SC)**
-
-**Marcos Rogério (PL - RO)**
-
-**Sergio Moro (PL - PR)**
-
-**Zucco (PL - RS)**
+**Arthur Henrique (PL - RR)**\
+**Douglas Ruas (PL - RJ)**\
+**Jorginho Mello (PL - SC)**\
+**Marcos Rogério (PL - RO)**\
+**Sergio Moro (PL - PR)**\
+**Zucco (PL - RS)**\
 
 
 _“A conquista de importantes governos estaduais, com destaque para o domínio na Região Sul e Sudeste, confere ao PL controle sobre orçamentos robustos, máquinas administrativas e vitrines de gestão. Para o governo federal, essa configuração exige um relacionamento institucional pautado pelo pragmatismo federativo (...), consolidando os palácios estaduais como os principais polos de contrapeso político ao Planalto rumo ao próximo ciclo eleitoral, favorável à direita”_, avalia o especialista em direito da EPADI, Diogo de Godoi Wandembruck.
@@ -182,48 +158,37 @@ _“A conquista de importantes governos estaduais, com destaque para o domínio 
 
 Dessa turma do PL, os governadores eleitos Marcos Rogério (PL - RO) e Sergio Moro (PL - PR) vêm direto do Senado. Assim como dois outros nomes:
 
-**Omar Aziz (PSD - AM)**
-
-**Cleitinho Azevedo (REPUBLICANOS - MG)**
+**Omar Aziz (PSD - AM)**\
+**Cleitinho Azevedo (REPUBLICANOS - MG)**\
 
 
 Com isso, é exigida uma reorganização no Senado onde os suplentes permanecem no cargo até 2031:
 
-Sai **Sergio Moro (PL - PR)** e entra Luis Felipe Cunha (PL - PR)
-
-Sai **Omar Aziz (PSD - AM)** e entra Cheila Moreira (PT - AM)
-
-Sai **Cleitinho Azevedo (REPUBLICANOS - MG)** e entra Alex Diniz (PL)
+Sai **Sergio Moro (PL - PR)** e entra Luis Felipe Cunha (PL - PR)\
+Sai **Omar Aziz (PSD - AM)** e entra Cheila Moreira (PT - AM)\
+Sai **Cleitinho Azevedo (REPUBLICANOS - MG)** e entra Alex Diniz (PL)\
 
 
 A saída de Marcos Rogério (PL - RO) não exige a longa permanência de um suplente, pois o mandato dele já se encerra em 1º de fevereiro de 2027. Os novos governadores e vice-governadores tomam posse no dia 6 de janeiro de 2027.
 
 Na contramão, alguns senadores tentaram se alçar como governadores, mas não obtiveram êxito:
 
-**Alan Rick (REPUBLICANOS - AC)** foi derrotado por Mailza Assis (PP - AC)
-
-**Efraim Filho (PL - PB)** foi derrotado por Lucas Ribeiro (PP - PB)
-
-**Professora Dorinha Seabra (UNIÃO - TO)** foi derrotada por Vicentinho Júnior (PSDB - TO)
-
-**Wellington Fagundes (PL - MT)** foi derrotado por Otaviano Pivetta (REPUBLICANOS - MT)
-
-**Wilder Morais (PL - GO)** foi derrotado por Daniel Vilela (MDB - GO)
+**Alan Rick (REPUBLICANOS - AC)** foi derrotado por Mailza Assis (PP - AC)\
+**Efraim Filho (PL - PB)** foi derrotado por Lucas Ribeiro (PP - PB)\
+**Professora Dorinha Seabra (UNIÃO - TO)** foi derrotada por Vicentinho Júnior (PSDB - TO)\
+**Wellington Fagundes (PL - MT)** foi derrotado por Otaviano Pivetta (REPUBLICANOS - MT)\
+**Wilder Morais (PL - GO)** foi derrotado por Daniel Vilela (MDB - GO)\
 
 
 Mesmo derrotados na disputa para o governo, todos seguem com mandato no Senado até 2031.
 
 Outros governadores eleitos assumiram o cargo após saídas dos atuais mandatários que buscavam uma vaga na Câmara Alta ou na Presidência da República:
 
-**Celina Leão (PP - DF)** assumiu o cargo em março de 2026, após a renúncia de Ibaneis Rocha (MDB - DF)  para disputar o Senado (ele não conseguiu uma vaga).
-
-**Daniel Vilela (MDB - GO)** assumiu o cargo em março de 2026, após a renúncia de Ronaldo Caiado (PSD) para disputar a Presidência da República (ele não conseguiu uma vaga).
-
-**Lucas Ribeiro (PP - PB)** assumiu o governo em abril de 2026, após a renúncia de João Azevêdo (PSB) para disputar o Senado (ele conseguiu uma vaga).
-
-**Mailza Assis (PP - AC)** assumiu o cargo em abril de 2026, após a renúncia de Gladson Cameli (PP) para disputar o Senado (ele não conseguiu uma vaga).
-
-**Otaviano Pivetta (REPUBLICANOS - MT)** assumiu o cargo em março de 2026, após a renúncia de Mauro Mendes (UB) para disputar o Senado (ele conseguiu uma vaga).
+**Celina Leão (PP - DF)** assumiu o cargo em março de 2026, após a renúncia de Ibaneis Rocha (MDB - DF)  para disputar o Senado (ele não conseguiu uma vaga).\
+**Daniel Vilela (MDB - GO)** assumiu o cargo em março de 2026, após a renúncia de Ronaldo Caiado (PSD) para disputar a Presidência da República (ele não conseguiu uma vaga).\
+**Lucas Ribeiro (PP - PB)** assumiu o governo em abril de 2026, após a renúncia de João Azevêdo (PSB) para disputar o Senado (ele conseguiu uma vaga).\
+**Mailza Assis (PP - AC)** assumiu o cargo em abril de 2026, após a renúncia de Gladson Cameli (PP) para disputar o Senado (ele não conseguiu uma vaga).\
+**Otaviano Pivetta (REPUBLICANOS - MT)** assumiu o cargo em março de 2026, após a renúncia de Mauro Mendes (UB) para disputar o Senado (ele conseguiu uma vaga).\
 
 Desses, Celina Leão (PP - DF) e Mailza Assis (PP - AC) conseguiram se eleger após disputa no 2º turno. Além do Acre e Distrito Federal, Amazonas, Espírito Santo, Rio Grande do Norte e Tocantins também tiveram mais um domingo de eleições:
 
@@ -249,9 +214,8 @@ Nesse turno também ocorreu um empate. Os eleitores de **Marquinho (PR)** destin
 
 As cidades onde houve empate no 1º turno deram a vitória para Lula no 2º turno:
 
-**Crixás do Tocantins (TO)** - Lula 699 x Flavio 668
-
-**Trabiju (SP)** - Lula 664 x Flavio 612
+**Crixás do Tocantins (TO)** - Lula 699 x Flavio 668\
+**Trabiju (SP)** - Lula 664 x Flavio 612\
 
 
 A atuação digital da campanha de Lula, no 2º turno, foi tida como fator preponderante para a vitória do petista. Porém, Diogo Wandembruck entende que a “reconquista do espaço físico e do contato direto com o eleitorado” teve mais peso que o “domínio algorítmico das redes sociais”.
@@ -287,9 +251,8 @@ Mesmo que todos esses votos - que também inclui votações para governo em Esta
 
 Do 1º para o 2º turno, a virada de Lula ocorreu em 213 cidades, incluindo duas capitais:
 
-**Macapá (AP)**
-
-**Rio de Janeiro (RJ)**
+**Macapá (AP)**\
+**Rio de Janeiro (RJ)**\
 
 
 <!-- GRÁFICO 16 -->
