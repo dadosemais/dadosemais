@@ -35,7 +35,7 @@ Por outro lado, os senadores que buscavam a reeleição no Espírito Santo e no 
 
 Com 40 novos nomes, a renovação é de 74,07%.
 
-**Diogo de Godoi Wandembruck, Bacharel em Direito e Pós-Graduando em Direito Administrativo pela Escola Paranaense de Direito (EPADI)**, explica que o êxito na reeleição costuma estar condicionado a três pilares: 
+**Diogo de Godoi Wandembruck, bacharel em Direito e Pós-Graduando em Direito Administrativo pela Escola Paranaense de Direito (EPADI)**, explica que o êxito na reeleição costuma estar condicionado a três pilares: 
 
 _“O primeiro envolve entregas tangíveis: enquanto obras públicas geram aprovação direta junto ao eleitorado, o envio de emendas e recursos aos municípios consolida o respaldo político de prefeitos e vereadores. O segundo fator é a articulação regional, expressa no alinhamento com as forças locais predominantes e na composição de chapa com o candidato favorito ao governo estadual. Por fim, em um cenário de forte polarização, uma identidade ideológica bem definida torna-se indispensável para mobilizar o eleitorado e viabilizar um novo mandato”_.
 
