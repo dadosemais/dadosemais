@@ -66,11 +66,9 @@ Depois do PL, o partido União Popular (UP) foi a sigla que mais colocou nomes n
 
 Cada Estado é representado por três senadores. Apenas o **Distrito Federal** terá uma composição completamente feminina:
 
-**Bia Kicis (PL)**
-
-**Michelle Bolsonaro (PL)**
-
-**Damares Alves (REPUBLICANOS)**
+**Bia Kicis (PL)**\
+**Michelle Bolsonaro (PL)**\
+**Damares Alves (REPUBLICANOS)**\
 
 
 Por outro lado,11 estados possuem apenas senadores do sexo masculino: BA, ES, MT, PA, PB, PR, RJ, RO, RS, SE, SP.
