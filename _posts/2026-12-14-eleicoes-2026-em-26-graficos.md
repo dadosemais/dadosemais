@@ -5,7 +5,7 @@ author: Maxmiliano Augusto
 resumo: "Ampla vitória do PL e virada do presidente Lula marcaram o pleito"
 image: /assets/capa-2026-12-14-eleicoes-2026-em-26-graficos.jpg
 image_alt: "Urna eletrônica"
-image_credit: "Fernando Frazão/Agência Brasil"
+image_credit: "Foto: Fernando Frazão/Agência Brasil"
 ---
 
 Um total de 1.059 deputados das unidades da federação, 513 deputados federais, 54 senadores, 27 governadores e 1 presidente da república foram escolhidos pelo povo brasileiro nas Eleições de 2026.
