@@ -83,6 +83,6 @@ Os esforços vêm mostrando resultados recentes: segundo o delegado, no primeiro
 **Faça o B.O.** imediatamente: Não espere. É o registro policial oficial que vai acionar o alerta no sistema de todas as viaturas do estado em tempo real, aumentando as chances de recuperação em blitze.\
 **Detalhe o crime**: Ao prestar queixa, lembre-se de apontar o local exato para que a Polícia Civil possa solicitar imagens de câmeras de segurança na região.\
 
-*****Os dados originais da SDS-PE possuem as seguintes opções no campo RESTITUIÇÃO: SIM e NÃO INFORMADO. Para esta matéria, consideramos restituídos apenas os veículos onde a informação SIM estava descrita. No entanto, entendemos que NÃO INFORMADO não indica, de fato, que o veículo não foi restituído. Sendo assim, o total de recuperações pode ser maior.
+*Os dados originais da SDS-PE possuem as seguintes opções no campo RESTITUIÇÃO: SIM e NÃO INFORMADO. Para esta matéria, consideramos restituídos apenas os veículos onde a informação SIM estava descrita. No entanto, entendemos que NÃO INFORMADO não indica, de fato, que o veículo não foi restituído. Sendo assim, o total de recuperações pode ser maior.
 
-Matéria publicada originalmente em radiojornal.com.br
+Matéria publicada originalmente em **[radiojornal.com.br](https://jc.uol.com.br/radio-jornal/)**
