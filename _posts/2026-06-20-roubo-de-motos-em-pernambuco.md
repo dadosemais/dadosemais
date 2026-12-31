@@ -40,7 +40,7 @@ No quesito marcas, a preferência dos assaltantes é esmagadora: a **Honda lider
 Geograficamente, a violência se concentra na Região Metropolitana. **O Recife apresenta o gráfico de crescimento mais acentuado**. Somente no ano passado, a SDS contabilizou 1.960 roubos de motos na capital, o que representa 26,31% do total de registros em 2025.
 
 O Recife vem liderando o ranking de municípios menos seguros para quem possui moto, acompanhado por cidades como Jaboatão dos Guararapes, Olinda e Paulista.
-O total de roubos de motos em todos os municípios pernambucanos no período de 2021 a 2025 pode ser consultado aqui.
+O total de roubos de motos em todos os municípios pernambucanos no período de 2021 a 2025 pode ser consultado **[aqui](https://public.flourish.studio/visualisation/29400225/)**.
 
 <!-- GRÁFICO 05 -->
 {% include grafico.html id="11sIq" altura="588" titulo="Roubos de motos por município (2021 - 2025)" %}
@@ -51,8 +51,7 @@ O perigo nas vias das cidades é materializado em histórias de trauma e sobrevi
 O porteiro Afonso Guedes relata o terror vivido, em 2017, ao ser assaltado na Avenida Agamenon Magalhães, área central do Recife, após parar a moto perto do Ministério do Trabalho para atender o telefone.
 Abordado por um assaltante armado e muito nervoso, ele cometeu o erro que as autoridades mais desaconselham: reagiu. 
 
-_"Eu me agarrei com ele, segurei no revólver, entrei em luta corporal. [...] Chegou logo em seguida outra moto. Era o comparsa dele [...] me bateu muito. Quase eu perco a visão", relembra Guedes. 
-_\
+_"Eu me agarrei com ele, segurei no revólver, entrei em luta corporal. [...] Chegou logo em seguida outra moto. Era o comparsa dele [...] me bateu muito. Quase eu perco a visão", relembra Guedes._
 
 Durante a fuga rastejante da vítima, um dos criminosos ainda efetuou um disparo que o atingiu de raspão.
 Sua moto, que era do ano e estava quitada, foi recuperada meses depois pela polícia, completamente desfigurada e com o chassi raspado, em uma boca de fumo em Jaboatão Velho. Os assaltantes, que possuíam extensa ficha criminal, foram presos posteriormente.
@@ -81,7 +80,7 @@ Os esforços vêm mostrando resultados recentes: segundo o delegado, no primeiro
 **Atenção redobrada à noite e madrugada**: Esses são os turnos favoritos dos assaltantes em Pernambuco.\
 **Nunca reaja**: Entregar o bem material é a única forma de preservar a sua vida. O nervosismo do criminoso pode resultar em tiros e agressões graves.\
 **Faça o B.O.** imediatamente: Não espere. É o registro policial oficial que vai acionar o alerta no sistema de todas as viaturas do estado em tempo real, aumentando as chances de recuperação em blitze.\
-**Detalhe o crime**: Ao prestar queixa, lembre-se de apontar o local exato para que a Polícia Civil possa solicitar imagens de câmeras de segurança na região.\
+**Detalhe o crime**: Ao prestar queixa, lembre-se de apontar o local exato para que a Polícia Civil possa solicitar imagens de câmeras de segurança na região.
 
 *Os dados originais da SDS-PE possuem as seguintes opções no campo RESTITUIÇÃO: SIM e NÃO INFORMADO. Para esta matéria, consideramos restituídos apenas os veículos onde a informação SIM estava descrita. No entanto, entendemos que NÃO INFORMADO não indica, de fato, que o veículo não foi restituído. Sendo assim, o total de recuperações pode ser maior.
 
